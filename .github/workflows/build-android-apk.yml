@@ -30,10 +30,10 @@ jobs:
         with:
           packages: ""
 
-      - name: Install Android SDK 37
+      - name: Install Android SDK 35
         run: |
           yes | sdkmanager --licenses
-          sdkmanager "platforms;android-37" "build-tools;37.0.0" "platform-tools"
+          sdkmanager "platforms;android-35" "build-tools;35.0.0" "platform-tools"
 
       - name: Set up Gradle 9.9.3
         uses: gradle/actions/setup-gradle@v6
